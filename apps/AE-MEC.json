@@ -1,0 +1,17 @@
+{
+  "name": "AE-MEC",
+  "tag": "v1.0.8",
+  "versionCode": 8,
+  "apk": {
+    "name": "AE-MEC-v1.0.8.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.8.apk",
+    "sha256": "00716dad36437395da95ccc36626310d699dc3addf3b6439bd54dbcc6e7dea8e",
+    "size": 6210965
+  },
+  "windows": {
+    "name": "AE-MEC-v1.0.8-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.8-win-x64.zip",
+    "sha256": "49dc5db7de9f6b89a28d5afe1f1a8111949c20decc268f131396bc843d06e982",
+    "size": 118071023
+  }
+}
