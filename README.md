@@ -1,0 +1,36 @@
+# AE-RELEASES
+
+Eseguibili pubblici della **suite AE** (APK Android e zip Windows). Il codice delle app è nei
+repository privati: qui arrivano solo i file pronti, caricati dalla CI di ogni app.
+
+AE-UPDATER (Android e Windows) legge questo repository **senza token**.
+
+## Contenuto
+- `apps.json`: registro delle app (nome, pacchetto Android, vecchi pacchetti). Per aggiungere
+  un'app alla suite si aggiunge qui.
+- `apps/<APP>.json`: ultima versione di ogni app, scritto dalla CI. Esempio:
+  ```json
+  {
+    "name": "AE-MEC", "tag": "v1.0.8", "versionCode": 8,
+    "apk":     { "name": "AE-MEC-v1.0.8.apk", "url": "…", "sha256": "…", "size": 5242880 },
+    "windows": { "name": "AE-MEC-v1.0.8-win-x64.zip", "url": "…", "sha256": "…", "size": 117440512 }
+  }
+  ```
+  `windows` c'è solo per le app con versione Windows.
+- Release con tag `<APP>` (una per app): contiene solo i file dell'ultima versione.
+- `.github/actions/publish`: azione usata dai workflow delle app per pubblicare qui.
+
+## Uso nei workflow delle app
+```yaml
+- uses: aendr8831-ai/AE-RELEASES/.github/actions/publish@main
+  with:
+    app: AE-MEC
+    tag: v1.0.${{ github.run_number }}
+    apk: out/AE-MEC.apk
+    zip: out/AE-MEC-win-x64.zip   # solo se c'è la versione Windows
+    token: ${{ secrets.AE_RELEASES_TOKEN }}
+```
+`AE_RELEASES_TOKEN`: token fine-grained con Contents in lettura e scrittura **solo** su
+AE-RELEASES, salvato con lo stesso nome nei secrets di ogni repository delle app.
+
+Non modificare a mano `apps/` né le release: li aggiorna la CI.

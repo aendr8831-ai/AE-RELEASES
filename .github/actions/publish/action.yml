@@ -1,0 +1,32 @@
+name: Pubblica su AE-RELEASES
+description: Carica APK e zip Windows nella release <APP> di AE-RELEASES e aggiorna apps/<APP>.json
+inputs:
+  app:
+    description: Nome dell'app (es. AE-MEC)
+    required: true
+  tag:
+    description: Tag della versione (es. v1.0.8)
+    required: true
+  apk:
+    description: Percorso dell'APK
+    required: false
+    default: ""
+  zip:
+    description: Percorso dello zip Windows (solo app con versione Windows)
+    required: false
+    default: ""
+  token:
+    description: Token con Contents in scrittura su AE-RELEASES (secret AE_RELEASES_TOKEN)
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        APP: ${{ inputs.app }}
+        TAG: ${{ inputs.tag }}
+        APK: ${{ inputs.apk }}
+        ZIP: ${{ inputs.zip }}
+        REPO: aendr8831-ai/AE-RELEASES
+      run: bash "${{ github.action_path }}/publish.sh"
