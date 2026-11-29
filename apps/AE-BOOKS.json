@@ -1,0 +1,11 @@
+{
+  "name": "AE-BOOKS",
+  "tag": "v1.0.10",
+  "versionCode": 10,
+  "apk": {
+    "name": "AE-BOOKS-v1.0.10.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-BOOKS/AE-BOOKS-v1.0.10.apk",
+    "sha256": "003af5e8eea5f4cc11360a1ce0c01bed07c86011da467676034cd0ed2fe8c834",
+    "size": 30714127
+  }
+}
