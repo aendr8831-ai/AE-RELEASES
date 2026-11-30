@@ -1,11 +1,11 @@
 {
   "name": "AE-MANAGE",
-  "tag": "v1.0.14",
-  "versionCode": 14,
+  "tag": "v1.0.18",
+  "versionCode": 18,
   "apk": {
-    "name": "AE-MANAGE-v1.0.14.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.14.apk",
-    "sha256": "461c474c689968bd967baa8a773f37cb912838138575b46804ba94c7c247f9a2",
-    "size": 14885490
+    "name": "AE-MANAGE-v1.0.18.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.18.apk",
+    "sha256": "ef56a64139141ea5c071f35cc1050ae741ef86aff9595c141c6f29312ff5b8ec",
+    "size": 14918258
   }
 }
