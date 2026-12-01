@@ -1,11 +1,11 @@
 {
   "name": "AE-SCAN",
-  "tag": "v1.0.21",
-  "versionCode": 21,
+  "tag": "v1.0.24",
+  "versionCode": 24,
   "apk": {
-    "name": "AE-SCAN-v1.0.21.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.21.apk",
-    "sha256": "dadf39423ee382dc70c59b86cddc62e896ccf56627525d541e8ffbd10b64c6a4",
-    "size": 28268746
+    "name": "AE-SCAN-v1.0.24.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.24.apk",
+    "sha256": "62d34bc814f20bc0943e7ed21c840f3beef852dfa7d673b2501463a95754595b",
+    "size": 28275574
   }
 }
