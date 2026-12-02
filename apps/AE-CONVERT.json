@@ -1,17 +1,17 @@
 {
   "name": "AE-CONVERT",
-  "tag": "v1.0.47",
-  "versionCode": 47,
+  "tag": "v1.0.48",
+  "versionCode": 48,
   "apk": {
-    "name": "AE-CONVERT-v1.0.47.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.47.apk",
-    "sha256": "5d1a965762f5441a35a574197e22c9cc3a14b283420b3813d56cb8ccd4637ba7",
-    "size": 28290855
+    "name": "AE-CONVERT-v1.0.48.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.48.apk",
+    "sha256": "3c444f2060643f71a0a30461dedce43e661962b3c99e5c30b8aa975bbc3b22fc",
+    "size": 28295264
   },
   "windows": {
-    "name": "AE-CONVERT-v1.0.47-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.47-win-x64.zip",
-    "sha256": "a67f0095df420e0d7ecb65e5a313927651ed781399641b8f6f17151718e4e1d3",
-    "size": 229636645
+    "name": "AE-CONVERT-v1.0.48-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.48-win-x64.zip",
+    "sha256": "44138a2b80e745369796184a451d29918fd460aea78c5b78c1c23d6840516428",
+    "size": 229640785
   }
 }
