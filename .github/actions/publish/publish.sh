@@ -39,7 +39,12 @@ MAC_JSON=null
 KEEP=()
 if [ -n "$APK" ]; then APK_JSON="$(asset "$APK" "$APP-$TAG.apk")"; KEEP+=("$APP-$TAG.apk"); fi
 if [ -n "$ZIP" ]; then ZIP_JSON="$(asset "$ZIP" "$APP-$TAG-win-x64.zip")"; KEEP+=("$APP-$TAG-win-x64.zip"); fi
-if [ -n "$MAC" ]; then MAC_JSON="$(asset "$MAC" "$APP-$TAG-mac-arm64.zip")"; KEEP+=("$APP-$TAG-mac-arm64.zip"); fi
+# La voce mac porta anche tag e versionCode dello zip: una release senza zip Mac (codice desktop
+# invariato, job Mac saltato) tiene lo zip Mac precedente e AE-UPDATER per Mac non vede aggiornamenti.
+if [ -n "$MAC" ]; then
+  MAC_JSON="$(asset "$MAC" "$APP-$TAG-mac-arm64.zip" | jq --arg tag "$TAG" --argjson vc "$VC" '. + {tag: $tag, versionCode: $vc}')"
+  KEEP+=("$APP-$TAG-mac-arm64.zip")
+fi
 
 # apps/<APP>.json nel ramo main (più workflow possono pubblicare insieme: push con riprova).
 git clone --depth 1 "https://ae-ci:${GH_TOKEN}@github.com/$REPO.git" "$WORK/repo" >&2
@@ -47,6 +52,16 @@ cd "$WORK/repo"
 git config user.name "AE-CI"
 git config user.email "ae-ci@users.noreply.github.com"
 mkdir -p apps
+if [ -z "$MAC" ] && [ -f "apps/$APP.json" ]; then
+  MAC_JSON="$(jq -c '.mac // null' "apps/$APP.json")"
+  if [ "$MAC_JSON" != null ]; then
+    # zip Mac di una versione precedente: resta pubblicato
+    MAC_JSON="$(jq -c --arg tag "$(jq -r .tag "apps/$APP.json")" --argjson vc "$(jq .versionCode "apps/$APP.json")" \
+      '{tag: $tag, versionCode: $vc} + .' <<<"$MAC_JSON")"
+    KEEP+=("$(jq -r .name <<<"$MAC_JSON")")
+    echo "Zip Mac invariato: resta $(jq -r .name <<<"$MAC_JSON")"
+  fi
+fi
 jq -n --arg app "$APP" --arg tag "$TAG" --argjson vc "$VC" \
       --argjson apk "$APK_JSON" --argjson win "$ZIP_JSON" --argjson mac "$MAC_JSON" \
       '{name: $app, tag: $tag, versionCode: $vc, apk: $apk, windows: $win, mac: $mac}

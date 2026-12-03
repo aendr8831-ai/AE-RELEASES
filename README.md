@@ -16,7 +16,7 @@ AE-UPDATER (Android e Windows) legge questo repository **senza token**.
     "windows": { "name": "AE-MEC-v1.0.8-win-x64.zip", "url": "…", "sha256": "…", "size": 117440512 }
   }
   ```
-  `windows` c'è solo per le app con versione Windows. `mac` (`<APP>-v1.0.N-mac-arm64.zip`) c'è solo per le app con versione Mac (dal 02/12/2026: AE-UPDATER, AE-SCAN).
+  `windows` c'è solo per le app con versione Windows. `mac` (`<APP>-v1.0.N-mac-arm64.zip`) c'è solo per le app con versione Mac (dal 02/12/2026: AE-UPDATER, AE-SCAN) e ha `tag` e `versionCode` propri: se una release esce senza zip Mac (codice desktop invariato) resta quello precedente.
 - Release con tag `<APP>` (una per app): contiene solo i file dell'ultima versione.
 - `.github/actions/publish`: azione usata dai workflow delle app per pubblicare qui.
 
