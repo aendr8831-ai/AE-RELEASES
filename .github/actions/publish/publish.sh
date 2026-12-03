@@ -10,7 +10,8 @@ if [ -z "${GH_TOKEN:-}" ]; then
 fi
 VC="${TAG##*.}"
 case "$VC" in ''|*[!0-9]*) echo "::error::Tag $TAG non nel formato v1.0.N"; exit 1;; esac
-[ -n "$APK$ZIP" ] || { echo "::error::Nessun file da pubblicare"; exit 1; }
+MAC="${MAC:-}"
+[ -n "$APK$ZIP$MAC" ] || { echo "::error::Nessun file da pubblicare"; exit 1; }
 
 WORK="$(mktemp -d)"
 
@@ -34,9 +35,11 @@ asset() { # <file> <nome pubblicato> → json dell'asset
 
 APK_JSON=null
 ZIP_JSON=null
+MAC_JSON=null
 KEEP=()
 if [ -n "$APK" ]; then APK_JSON="$(asset "$APK" "$APP-$TAG.apk")"; KEEP+=("$APP-$TAG.apk"); fi
 if [ -n "$ZIP" ]; then ZIP_JSON="$(asset "$ZIP" "$APP-$TAG-win-x64.zip")"; KEEP+=("$APP-$TAG-win-x64.zip"); fi
+if [ -n "$MAC" ]; then MAC_JSON="$(asset "$MAC" "$APP-$TAG-mac-arm64.zip")"; KEEP+=("$APP-$TAG-mac-arm64.zip"); fi
 
 # apps/<APP>.json nel ramo main (più workflow possono pubblicare insieme: push con riprova).
 git clone --depth 1 "https://ae-ci:${GH_TOKEN}@github.com/$REPO.git" "$WORK/repo" >&2
@@ -45,8 +48,8 @@ git config user.name "AE-CI"
 git config user.email "ae-ci@users.noreply.github.com"
 mkdir -p apps
 jq -n --arg app "$APP" --arg tag "$TAG" --argjson vc "$VC" \
-      --argjson apk "$APK_JSON" --argjson win "$ZIP_JSON" \
-      '{name: $app, tag: $tag, versionCode: $vc, apk: $apk, windows: $win}
+      --argjson apk "$APK_JSON" --argjson win "$ZIP_JSON" --argjson mac "$MAC_JSON" \
+      '{name: $app, tag: $tag, versionCode: $vc, apk: $apk, windows: $win, mac: $mac}
        | with_entries(select(.value != null))' > "apps/$APP.json"
 cat "apps/$APP.json"
 git add "apps/$APP.json"

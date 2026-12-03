@@ -1,6 +1,6 @@
 # AE-RELEASES
 
-Eseguibili pubblici della **suite AE** (APK Android e zip Windows). Il codice delle app è nei
+Eseguibili pubblici della **suite AE** (APK Android, zip Windows e zip Mac Apple Silicon). Il codice delle app è nei
 repository privati: qui arrivano solo i file pronti, caricati dalla CI di ogni app.
 
 AE-UPDATER (Android e Windows) legge questo repository **senza token**.
@@ -16,7 +16,7 @@ AE-UPDATER (Android e Windows) legge questo repository **senza token**.
     "windows": { "name": "AE-MEC-v1.0.8-win-x64.zip", "url": "…", "sha256": "…", "size": 117440512 }
   }
   ```
-  `windows` c'è solo per le app con versione Windows.
+  `windows` c'è solo per le app con versione Windows. `mac` (`<APP>-v1.0.N-mac-arm64.zip`) c'è solo per le app con versione Mac (dal 02/12/2026: AE-UPDATER, AE-SCAN).
 - Release con tag `<APP>` (una per app): contiene solo i file dell'ultima versione.
 - `.github/actions/publish`: azione usata dai workflow delle app per pubblicare qui.
 
@@ -28,6 +28,7 @@ AE-UPDATER (Android e Windows) legge questo repository **senza token**.
     tag: v1.0.${{ github.run_number }}
     apk: out/AE-MEC.apk
     zip: out/AE-MEC-win-x64.zip   # solo se c'è la versione Windows
+    mac: out/AE-SCAN-mac-arm64.zip   # solo se c'è la versione Mac
     token: ${{ secrets.AE_RELEASES_TOKEN }}
 ```
 `AE_RELEASES_TOKEN`: token fine-grained con Contents in lettura e scrittura **solo** su
