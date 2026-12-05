@@ -5,6 +5,7 @@
     { "name": "AE-SCAN",    "packageName": "it.aendr.ae.scan",    "repo": "AE-SCAN",    "oldPackages": ["com.aescan.app"] },
     { "name": "AE-MANAGE",  "packageName": "it.aendr.ae.manage",  "repo": "AE-MANAGE",  "oldPackages": ["it.ae.manage"] },
     { "name": "AE-BOOKS",   "packageName": "it.aendr.ae.books",   "repo": "AE-BOOKS",   "oldPackages": ["it.aendr.aebooks"] },
+    { "name": "AE-FINANCE", "packageName": "it.aendr.ae.finance", "repo": "AE-FINANCE" },
     { "name": "AE-UPDATER", "packageName": "it.ae.updater",       "repo": "AE-UPDATER" }
   ]
 }
