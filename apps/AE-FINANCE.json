@@ -1,25 +1,25 @@
 {
   "name": "AE-FINANCE",
-  "tag": "v1.0.9",
-  "versionCode": 9,
+  "tag": "v1.0.10",
+  "versionCode": 10,
   "apk": {
-    "name": "AE-FINANCE-v1.0.9.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.9.apk",
-    "sha256": "8a1c21129613fa43db654ac4e54ab71a24ab4e0e97a7c25e2f0235427ee80c55",
-    "size": 4102001
+    "name": "AE-FINANCE-v1.0.10.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.10.apk",
+    "sha256": "9397f6f72120cdf12dac5629f65f4bf4e1b3736e53debcb18e84cacc043c799b",
+    "size": 4106866
   },
   "windows": {
-    "name": "AE-FINANCE-v1.0.9-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.9-win-x64.zip",
-    "sha256": "040fd633312f0f0c5a5d622d718af6a38e53fb3cc15c7a9ab8d30f30e5f32b38",
-    "size": 113207805
+    "name": "AE-FINANCE-v1.0.10-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.10-win-x64.zip",
+    "sha256": "75c19c7192809328de1e53c0d2575f3d6d06a0cccdede9b3036981bd844ba576",
+    "size": 113212433
   },
   "mac": {
-    "name": "AE-FINANCE-v1.0.9-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.9-mac-arm64.zip",
-    "sha256": "0c76c040a11dd135a999625f5001e801c6bf3d50a6e29ee7b3f5a1fbd89be1e7",
-    "size": 99645698,
-    "tag": "v1.0.9",
-    "versionCode": 9
+    "name": "AE-FINANCE-v1.0.10-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.10-mac-arm64.zip",
+    "sha256": "27f4b7a0fa67ccf9bb88d86b4a4c0343d75b1b5eae3ac943a40c553686462d45",
+    "size": 99650398,
+    "tag": "v1.0.10",
+    "versionCode": 10
   }
 }
