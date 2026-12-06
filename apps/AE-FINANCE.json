@@ -1,11 +1,11 @@
 {
   "name": "AE-FINANCE",
-  "tag": "v1.0.4",
-  "versionCode": 4,
+  "tag": "v1.0.5",
+  "versionCode": 5,
   "apk": {
-    "name": "AE-FINANCE-v1.0.4.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.4.apk",
-    "sha256": "b193a398f7d2964b872efdd2d5c867e37aaa82dc30011cae6451bd087fa41cc6",
-    "size": 4096055
+    "name": "AE-FINANCE-v1.0.5.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-FINANCE/AE-FINANCE-v1.0.5.apk",
+    "sha256": "ef5364d15112eb67f9fd6dc00d902ef13223ea27bfa19d73c1490deb086f0693",
+    "size": 4097164
   }
 }
