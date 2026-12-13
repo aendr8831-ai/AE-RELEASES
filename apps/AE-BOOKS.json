@@ -1,11 +1,11 @@
 {
   "name": "AE-BOOKS",
-  "tag": "v1.0.17",
-  "versionCode": 17,
+  "tag": "v1.0.18",
+  "versionCode": 18,
   "apk": {
-    "name": "AE-BOOKS-v1.0.17.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-BOOKS/AE-BOOKS-v1.0.17.apk",
-    "sha256": "8f718c933a1904b7a5ea48d1e3b6c810e793af77cd27ce92e3cf3b3441417e51",
-    "size": 29923170
+    "name": "AE-BOOKS-v1.0.18.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-BOOKS/AE-BOOKS-v1.0.18.apk",
+    "sha256": "ae155a51929bd207d1baae07b2ea137c2acc62245f756d98c0630e099e96ddfd",
+    "size": 29923177
   }
 }
