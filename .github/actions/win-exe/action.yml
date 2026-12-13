@@ -16,6 +16,10 @@ inputs:
   version:
     description: Versione (es. 1.0.15)
     required: true
+  author:
+    description: Autore, per CompanyName e LegalCopyright dell'exe
+    required: false
+    default: AEndr
 runs:
   using: composite
   steps:
@@ -25,9 +29,10 @@ runs:
         ICON: ${{ inputs.icon }}
         NAME: ${{ inputs.name }}
         VER: ${{ inputs.version }}
+        AUTHOR: ${{ inputs.author }}
       run: |
         D="$RUNNER_TEMP/ae-win-exe"
         mkdir -p "$D"
         cp "${{ github.action_path }}/icona-exe.mjs" "$D/"
         [ -d "$D/node_modules/resedit" ] || npm install --prefix "$D" --no-save --no-audit --no-fund resedit@3.1.1 pe-library@2.0.3 >/dev/null
-        node "$D/icona-exe.mjs" "$EXE" "$ICON" "$NAME" "$VER"
+        node "$D/icona-exe.mjs" "$EXE" "$ICON" "$NAME" "$VER" "$AUTHOR"
