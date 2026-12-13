@@ -1,0 +1,33 @@
+name: Exe Windows senza Windows
+description: >-
+  Mette icona e dati di versione nell'.exe di un'app Electron per Windows compilata sul Mac o su Linux,
+  senza Wine (resedit, solo JavaScript). Da usare dopo electron-builder --win dir con
+  signAndEditExecutable=false e prima di electron-builder --win zip --prepackaged.
+inputs:
+  exe:
+    description: Percorso dell'exe (es. release/win-unpacked/AE-MEC.exe)
+    required: true
+  icon:
+    description: Icona .ico (es. build/icon.ico)
+    required: true
+  name:
+    description: Nome dell'app (es. AE-MEC)
+    required: true
+  version:
+    description: Versione (es. 1.0.15)
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        EXE: ${{ inputs.exe }}
+        ICON: ${{ inputs.icon }}
+        NAME: ${{ inputs.name }}
+        VER: ${{ inputs.version }}
+      run: |
+        D="$RUNNER_TEMP/ae-win-exe"
+        mkdir -p "$D"
+        cp "${{ github.action_path }}/icona-exe.mjs" "$D/"
+        [ -d "$D/node_modules/resedit" ] || npm install --prefix "$D" --no-save --no-audit --no-fund resedit@3.1.1 pe-library@2.0.3 >/dev/null
+        node "$D/icona-exe.mjs" "$EXE" "$ICON" "$NAME" "$VER"

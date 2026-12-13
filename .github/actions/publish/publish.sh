@@ -15,6 +15,10 @@ MAC="${MAC:-}"
 
 WORK="$(mktemp -d)"
 
+# Funziona sia su Linux sia sul Mac (runner self-hosted dal 13/12/2026): niente sha256sum né stat -c.
+sha256() { if command -v sha256sum >/dev/null 2>&1; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
+size() { wc -c < "$1" | tr -d ' '; }
+
 # Release fissa con tag <APP> (creata alla prima pubblicazione).
 if ! gh release view "$APP" -R "$REPO" >/dev/null 2>&1; then
   gh release create "$APP" -R "$REPO" --title "$APP" \
@@ -28,8 +32,8 @@ asset() { # <file> <nome pubblicato> → json dell'asset
   gh release upload "$APP" "$WORK/$name" -R "$REPO" --clobber >&2
   jq -n --arg name "$name" \
         --arg url "https://github.com/$REPO/releases/download/$APP/$name" \
-        --arg sha "$(sha256sum "$WORK/$name" | cut -d' ' -f1)" \
-        --argjson size "$(stat -c%s "$WORK/$name")" \
+        --arg sha "$(sha256 "$WORK/$name")" \
+        --argjson size "$(size "$WORK/$name")" \
         '{name: $name, url: $url, sha256: $sha, size: $size}'
 }
 
@@ -38,7 +42,12 @@ ZIP_JSON=null
 MAC_JSON=null
 KEEP=()
 if [ -n "$APK" ]; then APK_JSON="$(asset "$APK" "$APP-$TAG.apk")"; KEEP+=("$APP-$TAG.apk"); fi
-if [ -n "$ZIP" ]; then ZIP_JSON="$(asset "$ZIP" "$APP-$TAG-win-x64.zip")"; KEEP+=("$APP-$TAG-win-x64.zip"); fi
+# Anche la voce windows porta tag e versionCode propri: una release senza zip Windows (es. AE-UPDATER,
+# il cui zip Windows si fa solo quando cambia il codice desktop) tiene lo zip Windows precedente.
+if [ -n "$ZIP" ]; then
+  ZIP_JSON="$(asset "$ZIP" "$APP-$TAG-win-x64.zip" | jq --arg tag "$TAG" --argjson vc "$VC" '. + {tag: $tag, versionCode: $vc}')"
+  KEEP+=("$APP-$TAG-win-x64.zip")
+fi
 # La voce mac porta anche tag e versionCode dello zip: una release senza zip Mac (codice desktop
 # invariato, job Mac saltato) tiene lo zip Mac precedente e AE-UPDATER per Mac non vede aggiornamenti.
 if [ -n "$MAC" ]; then
@@ -52,15 +61,22 @@ cd "$WORK/repo"
 git config user.name "AE-CI"
 git config user.email "ae-ci@users.noreply.github.com"
 mkdir -p apps
-if [ -z "$MAC" ] && [ -f "apps/$APP.json" ]; then
-  MAC_JSON="$(jq -c '.mac // null' "apps/$APP.json")"
-  if [ "$MAC_JSON" != null ]; then
-    # zip Mac di una versione precedente: resta pubblicato
-    MAC_JSON="$(jq -c --arg tag "$(jq -r .tag "apps/$APP.json")" --argjson vc "$(jq .versionCode "apps/$APP.json")" \
-      '{tag: $tag, versionCode: $vc} + .' <<<"$MAC_JSON")"
-    KEEP+=("$(jq -r .name <<<"$MAC_JSON")")
-    echo "Zip Mac invariato: resta $(jq -r .name <<<"$MAC_JSON")"
-  fi
+# Zip non rifatto in questa versione: resta pubblicato quello precedente, con la sua versione.
+tieni() { # <voce: windows|mac> → json della voce precedente (o null)
+  local key="$1" j
+  [ -f "apps/$APP.json" ] || { echo null; return; }
+  j="$(jq -c --arg k "$key" '.[$k] // null' "apps/$APP.json")"
+  [ "$j" = null ] && { echo null; return; }
+  jq -c --arg tag "$(jq -r .tag "apps/$APP.json")" --argjson vc "$(jq .versionCode "apps/$APP.json")" \
+    '{tag: $tag, versionCode: $vc} + .' <<<"$j"
+}
+if [ -z "$MAC" ]; then
+  MAC_JSON="$(tieni mac)"
+  if [ "$MAC_JSON" != null ]; then KEEP+=("$(jq -r .name <<<"$MAC_JSON")"); echo "Zip Mac invariato: resta $(jq -r .name <<<"$MAC_JSON")"; fi
+fi
+if [ -z "$ZIP" ]; then
+  ZIP_JSON="$(tieni windows)"
+  if [ "$ZIP_JSON" != null ]; then KEEP+=("$(jq -r .name <<<"$ZIP_JSON")"); echo "Zip Windows invariato: resta $(jq -r .name <<<"$ZIP_JSON")"; fi
 fi
 jq -n --arg app "$APP" --arg tag "$TAG" --argjson vc "$VC" \
       --argjson apk "$APK_JSON" --argjson win "$ZIP_JSON" --argjson mac "$MAC_JSON" \
