@@ -6,6 +6,7 @@
     { "name": "AE-MANAGE",  "packageName": "it.aendr.ae.manage",  "repo": "AE-MANAGE",  "oldPackages": ["it.ae.manage"] },
     { "name": "AE-BOOKS",   "packageName": "it.aendr.ae.books",   "repo": "AE-BOOKS",   "oldPackages": ["it.aendr.aebooks"] },
     { "name": "AE-FINANCE", "packageName": "it.aendr.ae.finance", "repo": "AE-FINANCE" },
+    { "name": "AE-CHAT",    "packageName": "it.aendr.ae.chat",    "repo": "AE-CHAT" },
     { "name": "AE-UPDATER", "packageName": "it.ae.updater",       "repo": "AE-UPDATER" }
   ]
 }
