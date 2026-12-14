@@ -1,27 +1,27 @@
 {
   "name": "AE-CHAT",
-  "tag": "v1.0.11",
-  "versionCode": 11,
+  "tag": "v1.0.12",
+  "versionCode": 12,
   "apk": {
-    "name": "AE-CHAT-v1.0.11.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.11.apk",
-    "sha256": "a3f5cac28834adcd7acde6d284678e87adb5308a07eeeaac231d957c9e6c9e11",
-    "size": 11695115
+    "name": "AE-CHAT-v1.0.12.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.12.apk",
+    "sha256": "e11709152fe812a7541f4c3feb2a33fd87647d4dda44500fe682f8b73f346252",
+    "size": 11700891
   },
   "windows": {
-    "name": "AE-CHAT-v1.0.11-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.11-win-x64.zip",
-    "sha256": "ee4b269217c9bc84f0eadd99b645ef97a0613917d49e68111c1c90b3fdd7e40b",
-    "size": 133922859,
-    "tag": "v1.0.11",
-    "versionCode": 11
+    "name": "AE-CHAT-v1.0.12-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.12-win-x64.zip",
+    "sha256": "2874668909c4e7ef81aaeca132c358bb689f3c3d401730b0474037fe722e1f90",
+    "size": 133928701,
+    "tag": "v1.0.12",
+    "versionCode": 12
   },
   "mac": {
-    "name": "AE-CHAT-v1.0.11-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.11-mac-arm64.zip",
-    "sha256": "b17d1d21cf09acf17d729c12a71e2b69e1137e54ae94317a07997fe127be7451",
-    "size": 121278172,
-    "tag": "v1.0.11",
-    "versionCode": 11
+    "name": "AE-CHAT-v1.0.12-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CHAT/AE-CHAT-v1.0.12-mac-arm64.zip",
+    "sha256": "cc597f96be86296c02096e10393d33016a1c1e1c86250a8d04937bbbba6fcedf",
+    "size": 121285168,
+    "tag": "v1.0.12",
+    "versionCode": 12
   }
 }
