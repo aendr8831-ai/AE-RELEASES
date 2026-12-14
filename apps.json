@@ -1,12 +1,12 @@
 {
   "apps": [
-    { "name": "AE-MEC",     "packageName": "it.aendr.ae.mec",     "repo": "AE-MEC",     "oldPackages": ["com.aemec.app"] },
-    { "name": "AE-CONVERT", "packageName": "it.aendr.ae.convert", "repo": "AE-CONVERT", "oldPackages": ["it.aendr.aeconvert"] },
-    { "name": "AE-SCAN",    "packageName": "it.aendr.ae.scan",    "repo": "AE-SCAN",    "oldPackages": ["com.aescan.app"] },
-    { "name": "AE-MANAGE",  "packageName": "it.aendr.ae.manage",  "repo": "AE-MANAGE",  "oldPackages": ["it.ae.manage"] },
-    { "name": "AE-BOOKS",   "packageName": "it.aendr.ae.books",   "repo": "AE-BOOKS",   "oldPackages": ["it.aendr.aebooks"] },
-    { "name": "AE-FINANCE", "packageName": "it.aendr.ae.finance", "repo": "AE-FINANCE" },
-    { "name": "AE-CHAT",    "packageName": "it.aendr.ae.chat",    "repo": "AE-CHAT" },
+    { "name": "AE-MEC",     "packageName": "it.aendr.ae.mec",     "repo": "AE-MEC",     "oldPackages": ["com.aemec.app"], "descrizione": "Utility progettazione meccanica" },
+    { "name": "AE-CONVERT", "packageName": "it.aendr.ae.convert", "repo": "AE-CONVERT", "oldPackages": ["it.aendr.aeconvert"], "descrizione": "Convertitore disegni 2D in modelli 3D" },
+    { "name": "AE-SCAN",    "packageName": "it.aendr.ae.scan",    "repo": "AE-SCAN",    "oldPackages": ["com.aescan.app"], "descrizione": "Scansione 3D ambienti e oggetti" },
+    { "name": "AE-MANAGE",  "packageName": "it.aendr.ae.manage",  "repo": "AE-MANAGE",  "oldPackages": ["it.ae.manage"], "descrizione": "Gestione fogli di calcolo" },
+    { "name": "AE-BOOKS",   "packageName": "it.aendr.ae.books",   "repo": "AE-BOOKS",   "oldPackages": ["it.aendr.aebooks"], "descrizione": "Creazione di librerie direttamente da immagini" },
+    { "name": "AE-FINANCE", "packageName": "it.aendr.ae.finance", "repo": "AE-FINANCE", "descrizione": "Gestione portafoglio azionario" },
+    { "name": "AE-CHAT",    "packageName": "it.aendr.ae.chat",    "repo": "AE-CHAT", "descrizione": "Assistente personale e costruttore di applicazioni" },
     { "name": "AE-UPDATER", "packageName": "it.ae.updater",       "repo": "AE-UPDATER" }
   ]
 }
