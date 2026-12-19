@@ -1,12 +1,12 @@
 {
   "name": "AE-UPDATER",
-  "tag": "v1.0.60",
-  "versionCode": 60,
+  "tag": "v1.0.61",
+  "versionCode": 61,
   "apk": {
-    "name": "AE-UPDATER-v1.0.60.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.60.apk",
-    "sha256": "ddd1c7f638ff1596ac7d95cc36f54ba1819ed91327d0b2cf303c6e58c0a1cb52",
-    "size": 9672664
+    "name": "AE-UPDATER-v1.0.61.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.61.apk",
+    "sha256": "26df3749a275d3033ed071f489276e9da36b56f850642f9178c67cbac5a36755",
+    "size": 9613932
   },
   "windows": {
     "tag": "v1.0.59",
