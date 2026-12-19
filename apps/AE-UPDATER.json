@@ -1,27 +1,27 @@
 {
   "name": "AE-UPDATER",
-  "tag": "v1.0.57",
-  "versionCode": 57,
+  "tag": "v1.0.58",
+  "versionCode": 58,
   "apk": {
-    "name": "AE-UPDATER-v1.0.57.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.57.apk",
-    "sha256": "e531b132d2ad090f0266cc1328cfc4a24393382155dba9b02da9f87e7fd8c184",
+    "name": "AE-UPDATER-v1.0.58.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.58.apk",
+    "sha256": "ffd5a24bc82b2f2bd001927d66f0ebb1d7c9bd270e8b6f861a15f24652ce6ad5",
     "size": 9672564
   },
   "windows": {
-    "name": "AE-UPDATER-v1.0.57-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.57-win-x64.zip",
-    "sha256": "e49a8ed662fbbbc112ece5031ca9781fa3bc9971c8e966f0548d56d228790c00",
-    "size": 60308474,
-    "tag": "v1.0.57",
-    "versionCode": 57
+    "name": "AE-UPDATER-v1.0.58-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.58-win-x64.zip",
+    "sha256": "83929b7292dc24caf2097749fb2a8738c748085ab1f90d97d904d525857417ba",
+    "size": 60308549,
+    "tag": "v1.0.58",
+    "versionCode": 58
   },
   "mac": {
-    "name": "AE-UPDATER-v1.0.57-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.57-mac-arm64.zip",
-    "sha256": "be9b4823ecfcc7343b45656d099d436731309007ecacf246ca9f0f7572a37187",
-    "size": 66447871,
-    "tag": "v1.0.57",
-    "versionCode": 57
+    "name": "AE-UPDATER-v1.0.58-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-UPDATER/AE-UPDATER-v1.0.58-mac-arm64.zip",
+    "sha256": "f733b8dbb9b017154446072072b3c043d97eb21b1d864633dc5ba873abce9957",
+    "size": 66447956,
+    "tag": "v1.0.58",
+    "versionCode": 58
   }
 }
