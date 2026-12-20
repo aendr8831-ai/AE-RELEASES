@@ -1,19 +1,19 @@
 {
   "name": "AE-MEC",
-  "tag": "v1.0.20",
-  "versionCode": 20,
+  "tag": "v1.0.21",
+  "versionCode": 21,
   "apk": {
-    "name": "AE-MEC-v1.0.20.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.20.apk",
-    "sha256": "13c5a7cf1847cca10f68b465de788d727c23e74bf544121b4bb6bdb88fdab14a",
-    "size": 4991609
+    "name": "AE-MEC-v1.0.21.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.21.apk",
+    "sha256": "78e05b26b7470e96226d90bdce7e0aca608d98f5efb9d1ccc8cb5dd673a308e0",
+    "size": 4995655
   },
   "windows": {
-    "name": "AE-MEC-v1.0.20-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.20-win-x64.zip",
-    "sha256": "315c0ed118f9a6dffa177e066334a9d4e04e9e152242b4d68351cbd1cdaa811b",
-    "size": 117603303,
-    "tag": "v1.0.20",
-    "versionCode": 20
+    "name": "AE-MEC-v1.0.21-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MEC/AE-MEC-v1.0.21-win-x64.zip",
+    "sha256": "e97c6a12b2ada23de4077ec4567c85c638fe3510fc5863bd489ca576e45d6d60",
+    "size": 117605949,
+    "tag": "v1.0.21",
+    "versionCode": 21
   }
 }
