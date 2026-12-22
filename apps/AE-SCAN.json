@@ -1,27 +1,27 @@
 {
   "name": "AE-SCAN",
-  "tag": "v1.0.76",
-  "versionCode": 76,
+  "tag": "v1.0.77",
+  "versionCode": 77,
   "apk": {
-    "name": "AE-SCAN-v1.0.76.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.76.apk",
-    "sha256": "19e94597a95ee4109f61930ab0c94f0aef56cca414efe6d3ab35369eb7b3ab6d",
-    "size": 27831626
+    "name": "AE-SCAN-v1.0.77.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.77.apk",
+    "sha256": "2f98e0e14ad874a8729dc240d46c7336898370b201f36f95af08f7df12460791",
+    "size": 27835722
   },
   "windows": {
-    "name": "AE-SCAN-v1.0.76-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.76-win-x64.zip",
-    "sha256": "6e0915135f3b76274793f6ed84ba8db03ada296435aebbe761a0175c6cb12ee1",
-    "size": 244160298,
-    "tag": "v1.0.76",
-    "versionCode": 76
+    "name": "AE-SCAN-v1.0.77-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.77-win-x64.zip",
+    "sha256": "c71be1ba6980ecebe1cab93a68cbc8596f9a7249ab0249f52572dcc1a7122515",
+    "size": 244183930,
+    "tag": "v1.0.77",
+    "versionCode": 77
   },
   "mac": {
-    "name": "AE-SCAN-v1.0.76-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.76-mac-arm64.zip",
-    "sha256": "108ce2549b1557ccaf5dea8342a7a5eeccc9ec22511c141f8198af91027e3b16",
-    "size": 230156203,
-    "tag": "v1.0.76",
-    "versionCode": 76
+    "name": "AE-SCAN-v1.0.77-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-SCAN/AE-SCAN-v1.0.77-mac-arm64.zip",
+    "sha256": "f58a2c75f05c82c3c498a381f4c777d475e56459755c29b71808b282ca8bacd4",
+    "size": 230179997,
+    "tag": "v1.0.77",
+    "versionCode": 77
   }
 }
