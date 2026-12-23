@@ -1,27 +1,27 @@
 {
   "name": "AE-MANAGE",
-  "tag": "v1.0.42",
-  "versionCode": 42,
+  "tag": "v1.0.43",
+  "versionCode": 43,
   "apk": {
-    "name": "AE-MANAGE-v1.0.42.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.42.apk",
-    "sha256": "ef82dd4ed5a544920735ff001192dd3d479f80538763045f099d9f3609b5ac90",
-    "size": 16179157
+    "name": "AE-MANAGE-v1.0.43.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.43.apk",
+    "sha256": "a4953895ac9af9841039a92b9e8f98ef74afc16242b05cb2ba2b43f02b185a43",
+    "size": 16204747
   },
   "windows": {
-    "name": "AE-MANAGE-v1.0.42-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.42-win-x64.zip",
-    "sha256": "8681f6b18f2dceb812a44d36cd1c66dd1e0f2726bfd3350b4c4bebdfea3930e6",
-    "size": 113278598,
-    "tag": "v1.0.42",
-    "versionCode": 42
+    "name": "AE-MANAGE-v1.0.43-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.43-win-x64.zip",
+    "sha256": "ae529086613100e688ca091851361bd216dc5c7350cfb37d26bcb28114cd99aa",
+    "size": 113329653,
+    "tag": "v1.0.43",
+    "versionCode": 43
   },
   "mac": {
-    "name": "AE-MANAGE-v1.0.42-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.42-mac-arm64.zip",
-    "sha256": "9a0a3fe151ab6f4a21e59698b530df3b922d2b12e8ae1970b5bfdab52bb30c7c",
-    "size": 99637441,
-    "tag": "v1.0.42",
-    "versionCode": 42
+    "name": "AE-MANAGE-v1.0.43-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-MANAGE/AE-MANAGE-v1.0.43-mac-arm64.zip",
+    "sha256": "37aab6269ad386f58873c1611610f6e1707a1aed4a848f1548806db5f5b66b9b",
+    "size": 99690790,
+    "tag": "v1.0.43",
+    "versionCode": 43
   }
 }
