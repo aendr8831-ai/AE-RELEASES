@@ -1,27 +1,27 @@
 {
   "name": "AE-CONVERT",
-  "tag": "v1.0.66",
-  "versionCode": 66,
+  "tag": "v1.0.67",
+  "versionCode": 67,
   "apk": {
-    "name": "AE-CONVERT-v1.0.66.apk",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.66.apk",
-    "sha256": "8840dad893d647ed50fa15757607cde38b5af3e2661c980419f447def30b7965",
-    "size": 27634271
+    "name": "AE-CONVERT-v1.0.67.apk",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.67.apk",
+    "sha256": "be57accdb95bdd8b2126bc13271d6be6c285710081f197ee0734afa2c092c3e7",
+    "size": 27634274
   },
   "windows": {
-    "name": "AE-CONVERT-v1.0.66-win-x64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.66-win-x64.zip",
-    "sha256": "55cade457a16efb2448bcbf7c9fdfb53c4aa47097388a5e6c0de3dab4a01f4be",
-    "size": 226701070,
-    "tag": "v1.0.66",
-    "versionCode": 66
+    "name": "AE-CONVERT-v1.0.67-win-x64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.67-win-x64.zip",
+    "sha256": "093ee8085c68917d7abff60fa7e70321ea0b82672f8ade910c5e73243b4c3880",
+    "size": 250841012,
+    "tag": "v1.0.67",
+    "versionCode": 67
   },
   "mac": {
-    "name": "AE-CONVERT-v1.0.66-mac-arm64.zip",
-    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.66-mac-arm64.zip",
-    "sha256": "e801df0df88c310a4f7278e2fc511e0a90964844034c6d69c7fa9d3470d492ab",
-    "size": 209728708,
-    "tag": "v1.0.66",
-    "versionCode": 66
+    "name": "AE-CONVERT-v1.0.67-mac-arm64.zip",
+    "url": "https://github.com/aendr8831-ai/AE-RELEASES/releases/download/AE-CONVERT/AE-CONVERT-v1.0.67-mac-arm64.zip",
+    "sha256": "b4fcbff22ee2ca598ef7379e0d6d51843ac25c14654d590706bd7f042777d24a",
+    "size": 220527188,
+    "tag": "v1.0.67",
+    "versionCode": 67
   }
 }
